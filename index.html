@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hello World</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ctext y=%2227%22 font-size=%2227%22%3E🌍%3C/text%3E%3C/svg%3E">
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      background: #fff8e9;
+      color: #182f59;
+      font-family: system-ui, sans-serif;
+    }
+    main { text-align: center; }
+    svg { width: clamp(90px, 18vw, 180px); }
+    h1 {
+      margin: .2em 0 0;
+      font-size: clamp(2rem, 13vw, 8rem);
+      letter-spacing: -.06em;
+    }
+    span { color: #e34b25; }
+  </style>
+</head>
+<body>
+  <main>
+    <svg viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4">
+      <g transform="rotate(18 60 60)">
+        <circle cx="60" cy="60" r="54" fill="#82dfca"/>
+        <ellipse cx="60" cy="60" rx="25" ry="54"/>
+        <path d="M6 60H114 M15 30Q60 45 105 30 M15 90Q60 75 105 90"/>
+      </g>
+    </svg>
+    <h1>Hello World<span>!</span></h1>
+  </main>
+</body>
+</html>
